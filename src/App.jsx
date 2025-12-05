@@ -180,10 +180,10 @@ function App() {
       </div>
 
       {todos.length > 0 && (
-        <div className="flex flex-col gap-2 border bg-blue-200 rounded-lg p-2 w-5/6">
+        <div className="flex flex-col gap-2 border border-indigo-500 bg-blue-200 rounded-lg p-2 w-2/5">
           {todos.map((todo) => (
             <div
-              className="flex items-center justify-between bg-blue-700 rounded-md p-2 text-white"
+              className="flex items-center justify-between bg-blue-200 rounded-md p-2 text-black"
               key={todo.todo_id}
             >
               <div className="flex gap-2 items-center">
